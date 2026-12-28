@@ -1,6 +1,6 @@
 {
-  "version": "2.3.2",
-  "notes": "Плашка обновления видна сразу при открытии панели",
-  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.3.2.zip",
-  "sha256": "d3fa50ab01f6e2ef2b624ff58a9cd81de708494332d619d24c07044ec8a1aad4"
+  "version": "2.4.0",
+  "notes": "Новые инструменты: Organize и Organize & Clean",
+  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.4.0.zip",
+  "sha256": "1aa7738c3bcfc464e249ecd385f0fe9fe36218d0ade1250317ed7851ffb9d345"
 }
