@@ -1,6 +1,6 @@
 {
-  "version": "2.3.1",
-  "notes": "Un-precomp: слои встают на свои места по времени",
-  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.3.1.zip",
-  "sha256": "acf7e38c703c85f07c33523705b9eb615916040da4aa9dfd0a4c16a5ab767063"
+  "version": "2.3.2",
+  "notes": "Плашка обновления видна сразу при открытии панели",
+  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.3.2.zip",
+  "sha256": "d3fa50ab01f6e2ef2b624ff58a9cd81de708494332d619d24c07044ec8a1aad4"
 }
