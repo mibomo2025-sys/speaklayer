@@ -1,6 +1,6 @@
 {
-  "version": "2.4.0",
-  "notes": "Новые инструменты: Organize и Organize & Clean",
-  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.4.0.zip",
-  "sha256": "1aa7738c3bcfc464e249ecd385f0fe9fe36218d0ade1250317ed7851ffb9d345"
+  "version": "2.5.0",
+  "notes": "Новые инструменты: Sequence и Remove Pauses",
+  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.5.0.zip",
+  "sha256": "4a3f4ba641162751a175d9aa08f55a8d33c06434d0e1ac8b1a291c7f206b66df"
 }
