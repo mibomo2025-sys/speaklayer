@@ -1,6 +1,6 @@
 {
-  "version": "2.5.0",
-  "notes": "Новые инструменты: Sequence и Remove Pauses",
-  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.5.0.zip",
-  "sha256": "4a3f4ba641162751a175d9aa08f55a8d33c06434d0e1ac8b1a291c7f206b66df"
+  "version": "2.6.2",
+  "notes": "Вкладки в виде кнопок",
+  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.6.2.zip",
+  "sha256": "0cd371511ca0616dfbfce0147bb677403199abc10502cf6d4d00b49fe89fd7a4"
 }
