@@ -1,6 +1,6 @@
 {
-  "version": "2.6.4",
-  "notes": "Pre-flight: JP=JA, рендер даже с ошибками, точнее поиск дисклеймера",
-  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.6.4.zip",
-  "sha256": "18c35551eb51ad7f17711b17bb87bc90ea53eb3c7f4df96f7956906414b2f192"
+  "version": "2.6.5",
+  "notes": "Новый порядок инструментов в Tools",
+  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.6.5.zip",
+  "sha256": "c9eff29ef56f9a3eda69b12e998b0927205e64a1fdfe25961c8e0ed2a7562572"
 }
