@@ -1,6 +1,6 @@
 {
-  "version": "2.6.5",
-  "notes": "Новый порядок инструментов в Tools",
-  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.6.5.zip",
-  "sha256": "c9eff29ef56f9a3eda69b12e998b0927205e64a1fdfe25961c8e0ed2a7562572"
+  "version": "2.7.2",
+  "notes": "Исправлен бокс за текстом субтитров",
+  "url": "https://raw.githubusercontent.com/mibomo2025-sys/speaklayer/main/speaklayer-code-2.7.2.zip",
+  "sha256": "88bcb69569bbbb3f4b8e4d618694f94a5714c5fa21d5a239f8710145d6a6ebac"
 }
